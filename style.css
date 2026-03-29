@@ -1,0 +1,226 @@
+/* Custom CSS styles over Bootstrap */
+body {
+    background-color: #000 !important;
+    font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+    overflow-x: hidden;
+}
+
+.hero-section {
+    min-height: 100vh;
+    padding-bottom: 50px;
+}
+
+.hero-bg {
+    background: url(photos/bg1.jpg)no-repeat center center/cover;
+}
+
+.overlay {
+    background: rgba(0, 0, 0, 0.4);
+    background-image: linear-gradient(to top, rgba(0, 0, 0, 0.8) 0, rgba(0, 0, 0, 0) 60%, rgba(0, 0, 0, 0.8) 100%);
+}
+
+.curve-container {
+    height: 120px;
+    z-index: 2;
+    overflow: hidden;
+    bottom: -5px;
+}
+
+/* Red/Pink gradient arch */
+.arch-gradient {
+    position: absolute;
+    bottom: 0px;
+    left: -10%;
+    width: 120%;
+    height: 250px;
+    background: radial-gradient(50% 100% at 50% 100%, transparent 40%, rgba(229, 9, 20, 0.6) 100%);
+    border-radius: 50% 50% 0 0;
+    filter: blur(8px);
+    z-index: 1;
+}
+
+.arch-solid {
+    position: absolute;
+    bottom: 0px;
+    left: -10%;
+    width: 120%;
+    height: 150px;
+    background-color: #000;
+    border-radius: 50% 50% 0 0;
+    z-index: 2;
+}
+
+.lang-select-wrapper {
+    position: relative;
+    display: inline-block;
+}
+
+.lang-select-wrapper::before {
+    content: "\f1ab"; /* FontAwesome Language Icon */
+    font-family: "Font Awesome 6 Free";
+    font-weight: 900;
+    position: absolute;
+    left: 12px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: white;
+    pointer-events: none;
+}
+
+.lang-select {
+    padding-left: 35px !important;
+    background-color: rgba(0, 0, 0, 0.6) !important;
+}
+
+.sign-in-btn, .get-started-btn {
+    background-color: #e50914 !important;
+    border-color: #e50914 !important;
+}
+
+.sign-in-btn:hover, .get-started-btn:hover {
+    background-color: #c11119 !important;
+    border-color: #c11119 !important;
+}
+
+.banner-heading {
+    max-width: 800px;
+    margin: 0 auto;
+    font-size: 3.5rem;
+}
+
+.email-form {
+    max-width: 600px;
+}
+
+.email-input {
+    background-color: rgba(22, 22, 22, 0.7) !important;
+    border: 1px solid rgba(255, 255, 255, 0.5) !important;
+    color: white !important;
+}
+
+.email-input::placeholder {
+    color: #bbb !important;
+}
+
+.email-input:focus {
+    background-color: rgba(22, 22, 22, 0.7) !important;
+    border-color: white !important;
+    box-shadow: none !important;
+    color: white !important;
+}
+
+/* Trending Slider */
+.trending-slider {
+    scrollbar-width: none; /* Firefox */
+    padding-top: 20px;
+    padding-bottom: 20px;
+    padding-left: 30px;
+}
+.trending-slider::-webkit-scrollbar {
+    display: none; /* Chrome */
+}
+
+.trending-item {
+    min-width: 180px;
+    transition: transform 0.3s ease;
+    cursor: pointer;
+}
+
+.trending-item:hover {
+    transform: scale(1.05);
+}
+
+.trending-poster {
+    width: 166px;
+    height: 250px;
+    object-fit: cover;
+    margin-left: 20px;
+}
+
+/* Ranks layout - massive numbers with stroke */
+.trending-rank {
+    position: absolute;
+    left: -20px;
+    bottom: -15px;
+    font-size: 130px;
+    font-weight: 900;
+    color: #000;
+    -webkit-text-stroke: 4px #fff;
+    line-height: 1;
+    z-index: 10;
+}
+
+/* More Reasons Cards */
+.reason-card {
+    background-image: linear-gradient(135deg, rgba(25, 33, 69, 1) 0%, rgba(20, 20, 20, 1) 100%);
+    min-height: 250px;
+}
+
+.reason-p {
+    font-size: 0.95rem;
+    line-height: 1.4;
+}
+
+.reason-icon {
+    font-size: 3rem;
+    color: #fff;
+    margin-bottom: -10px;
+    margin-right: -10px;
+}
+
+/* FAQ Accordion Specific Styles */
+.faq-container {
+    max-width: 1200px; /* matched the screenshot */
+}
+
+/* Change accordion icons to plus and cross */
+.accordion-button::after {
+    background-image: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" fill="white"><path fill-rule="evenodd" d="M8 2a.5.5 0 0 1 .5.5v5h5a.5.5 0 0 1 0 1h-5v5a.5.5 0 0 1-1 0v-5h-5a.5.5 0 0 1 0-1h5v-5A.5.5 0 0 1 8 2Z"/></svg>') !important;
+    background-size: 2rem;
+    width: 2rem;
+    height: 2rem;
+}
+
+.accordion-button:not(.collapsed)::after {
+    background-image: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" fill="white"><path d="M4.646 4.646a.5.5 0 0 1 .708 0L8 7.293l2.646-2.647a.5.5 0 0 1 .708.708L8.707 8l2.647 2.646a.5.5 0 0 1-.708.708L8 8.707l-2.646 2.647a.5.5 0 0 1-.708-.708L7.293 8 4.646 5.354a.5.5 0 0 1 0-.708z"/></svg>') !important;
+    transform: none; /* remove bootstrap's rotate */
+}
+
+.accordion-button {
+    background-color: #2d2d2d !important;
+    transition: background-color 0.2s;
+    border: none !important;
+}
+
+.accordion-button:hover {
+    background-color: #414141 !important;
+}
+
+.accordion-button:not(.collapsed) {
+    background-color: #2d2d2d !important;
+    color: white !important;
+    box-shadow: none !important;
+}
+
+.accordion-item {
+    border: none !important;
+    margin-bottom: 0.5rem;
+}
+
+.accordion-body {
+    background-color: #2d2d2d !important;
+}
+
+.footer-container {
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+@media (max-width: 768px) {
+    .banner-heading {
+        font-size: 2.5rem;
+    }
+    .email-form {
+        flex-direction: column;
+    }
+}
